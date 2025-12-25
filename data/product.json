@@ -1,0 +1,132 @@
+[
+  {
+    "id": "valve_001",
+    "name": "High Pressure Ball Valve Series 3000",
+    "manufacturer": "Steinberg Valves GmbH",
+    "country": "Germany",
+    "category": "ball_valve",
+    "image": "https://placehold.co/400x300/1e293b/white?text=Ball+Valve",
+    "specs": {
+      "pressure_rating": "PN 100",
+      "size": "DN 50",
+      "material": "Stainless Steel 316",
+      "temperature_range": "-20°C to 200°C",
+      "connection_type": "Flanged",
+      "certifications": ["ISO 9001", "API 6D", "CE"]
+    },
+    "price_range": "€500 - €800",
+    "lead_time": "2-3 weeks",
+    "description": "Heavy-duty ball valve designed for high-pressure industrial applications. Suitable for oil & gas, chemical processing, and power generation.",
+    "applications": ["Oil & Gas", "Chemical Processing", "Power Generation"],
+    "features": [
+      "Full bore design",
+      "Fire-safe construction",
+      "Anti-static device",
+      "Low operating torque"
+    ]
+  },
+  {
+    "id": "valve_002",
+    "name": "Industrial Gate Valve GV-2000",
+    "manufacturer": "Müller Industries AG",
+    "country": "Germany",
+    "category": "gate_valve",
+    "image": "https://placehold.co/400x300/334155/white?text=Gate+Valve",
+    "specs": {
+      "pressure_rating": "PN 40",
+      "size": "DN 100",
+      "material": "Carbon Steel WCB",
+      "temperature_range": "-29°C to 425°C",
+      "connection_type": "Flanged RF",
+      "certifications": ["DIN 3352", "EN 1984", "CE"]
+    },
+    "price_range": "€350 - €600",
+    "lead_time": "3-4 weeks",
+    "description": "Reliable gate valve for on-off service in water, steam, and oil applications. Rising stem design with OS&Y configuration.",
+    "applications": ["Water Treatment", "Steam Systems", "HVAC"],
+    "features": [
+      "Rising stem",
+      "Bolted bonnet",
+      "Renewable seat rings",
+      "Backseat for packing maintenance"
+    ]
+  },
+  {
+    "id": "valve_003",
+    "name": "Butterfly Valve BF-500",
+    "manufacturer": "Schmidt Armaturen GmbH",
+    "country": "Germany",
+    "category": "butterfly_valve",
+    "image": "https://placehold.co/400x300/475569/white?text=Butterfly+Valve",
+    "specs": {
+      "pressure_rating": "PN 16",
+      "size": "DN 200",
+      "material": "Ductile Iron GGG40",
+      "temperature_range": "-10°C to 120°C",
+      "connection_type": "Wafer",
+      "certifications": ["EN 593", "ISO 5752", "CE"]
+    },
+    "price_range": "€200 - €400",
+    "lead_time": "1-2 weeks",
+    "description": "Compact butterfly valve with EPDM seat liner. Ideal for water, wastewater, and low-pressure gas applications.",
+    "applications": ["Water Distribution", "Wastewater", "HVAC"],
+    "features": [
+      "Quarter-turn operation",
+      "Space-saving design",
+      "Low maintenance",
+      "Available with electric actuator"
+    ]
+  },
+  {
+    "id": "valve_004",
+    "name": "Check Valve CV-150 Non-Return",
+    "manufacturer": "Weber Valve Systems",
+    "country": "Germany",
+    "category": "check_valve",
+    "image": "https://placehold.co/400x300/64748b/white?text=Check+Valve",
+    "specs": {
+      "pressure_rating": "PN 25",
+      "size": "DN 80",
+      "material": "Bronze",
+      "temperature_range": "-20°C to 150°C",
+      "connection_type": "Threaded",
+      "certifications": ["DIN 3202", "EN 12288"]
+    },
+    "price_range": "€150 - €250",
+    "lead_time": "Stock item",
+    "description": "Swing check valve prevents backflow in piping systems. Spring-assisted closure for rapid response.",
+    "applications": ["Pump Protection", "Boiler Systems", "Heating"],
+    "features": [
+      "Spring-assisted closure",
+      "Low pressure drop",
+      "Horizontal or vertical mounting",
+      "Compact design"
+    ]
+  },
+  {
+    "id": "valve_005",
+    "name": "Globe Valve GL-800",
+    "manufacturer": "Braun Industrieventile",
+    "country": "Germany",
+    "category": "globe_valve",
+    "image": "https://placehold.co/400x300/78716c/white?text=Globe+Valve",
+    "specs": {
+      "pressure_rating": "PN 63",
+      "size": "DN 65",
+      "material": "Stainless Steel 304",
+      "temperature_range": "-40°C to 300°C",
+      "connection_type": "Flanged",
+      "certifications": ["ASME B16.34", "ISO 15761", "CE"]
+    },
+    "price_range": "€450 - €750",
+    "lead_time": "2-3 weeks",
+    "description": "Precision throttling globe valve for flow regulation. Ideal for steam, condensate, and thermal oil service.",
+    "applications": ["Steam Control", "Chemical Processing", "Thermal Oil"],
+    "features": [
+      "Linear flow characteristic",
+      "Renewable trim",
+      "Backseating stem",
+      "Optional pneumatic actuator"
+    ]
+  }
+]
